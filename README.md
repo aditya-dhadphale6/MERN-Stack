@@ -1,8 +1,8 @@
-# JavaScript Practice
+# MERN Stack — Learning Journey
 
-JavaScript fundamentals practice — the foundation layer of my full-stack MERN learning.
+My full-stack MERN learning, stage by stage. Current stage: JavaScript fundamentals practice to get comfortable with JS before React, Node, Express and MongoDB.
 
-This repo is practice, not a project. Production-style MERN projects live in their own repositories with deployed links.
+This repo is the learning record. Production-style MERN projects will live in their own repositories with deployed links.
 
 ## Contents
 - `JS/01-Functions` — product of two numbers, prime checks, primes in a range
